@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>XIN KM NHANH</title>
+
+<style>
+body{
+background:#0d0f2b;
+font-family:Arial;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+.box{
+background:#1a1d4a;
+padding:20px;
+border-radius:10px;
+max-width:400px;
+margin:auto;
+}
+
+input,select{
+width:90%;
+padding:10px;
+margin:10px;
+border-radius:6px;
+border:none;
+}
+
+button{
+background:#ff0066;
+color:white;
+border:none;
+padding:10px 20px;
+border-radius:6px;
+font-size:16px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="box">
+
+<h2>Tool Xin KM Nhanh</h2>
+
+<select id="site">
+<option value="https://sukien.xyz/?promo_id=FN68K">F168</option>
+<option value="https://khuyenmaicm88.com/?promo_id=CM58K">CM88</option>
+<option value="https://khuyen-mai-c168.pages.dev/?promo_id=C68K">C168</option>
+<option value="https://khuyenmai-sc88.pages.dev/?promo_id=SC68K">SC88</option>
+<option value="https://fly88code.net/?promo_id=FLY58">Fly88</option>
+</select>
+
+<br>
+
+<input type="text" placeholder="Nhập tên tài khoản">
+
+<br>
+
+<button onclick="run()">Xin KM</button>
+
+</div>
+
+<script>
+
+function run(){
+
+let site=document.getElementById("site").value
+
+alert("Đang mở link khuyến mãi...")
+
+window.open(site,"_blank")
+
+}
+
+</script>
+
+</body>
+</html>
